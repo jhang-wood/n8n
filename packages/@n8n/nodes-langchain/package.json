@@ -203,7 +203,7 @@
     "js-tiktoken": "^1.0.12",
     "langchain": "0.3.28",
     "lodash": "catalog:",
-    "mammoth": "1.7.2",
+    "mammoth": "1.11.0",
     "mime-types": "2.1.35",
     "mongodb": "6.11.0",
     "n8n-nodes-base": "workspace:*",
